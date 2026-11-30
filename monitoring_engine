@@ -1,0 +1,23 @@
+          CONFIGURATION
+                |
+                v
+          TARGET MANAGER
+                |
+                v
+           PROBE ENGINE
+                |
+                v
+         OBSERVATION RESULT
+                |
+                v
+          STATE TRACKER
+                |
+          +-----+-----+
+          |           |
+          v           v
+      DATABASE     EVENT ENGINE
+          |           |
+          +-----+-----+
+                |
+                v
+          DASHBOARD API
