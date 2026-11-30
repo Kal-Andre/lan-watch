@@ -1,0 +1,38 @@
+lan-watch/
+│
+├── config/
+│   ├── settings.toml
+│   └── targets.toml
+│
+├── monitoring/
+│   ├── availability.py
+│   ├── latency.py
+│   ├── packet_loss.py
+│   ├── bandwidth.py
+│   ├── interface_monitor.py
+│   ├── device_discovery.py
+│   ├── service_monitor.py
+│   ├── configuration_monitor.py
+│   └── infrastructure_monitor.py
+│
+├── core/
+│   ├── scheduler.py
+│   ├── collector.py
+│   ├── event_engine.py
+│   ├── alert_engine.py
+│   ├── database.py
+│   └── logger.py
+│
+├── storage/
+│   └── lan_watch.db
+│
+├── logs/
+│   ├── system.log
+│   └── monitoring.log
+│
+├── reports/
+│
+├── tests/
+│
+├── main.py
+└── README.md
