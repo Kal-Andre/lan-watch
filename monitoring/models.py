@@ -6,12 +6,12 @@ class Target:
     id: str
     name: str
     host: str
-    timeout_seconds:float = 2.0
+    # timeout_seconds:float = 2.0
 
 @dataclass
 class ProbeResult:
     target_id: str
-    checkedUp: datetime
+    checked_at: datetime
     success: bool
     latency_ms: float | None = None
-    error_message: str | None = None
+    error: str | None = None
