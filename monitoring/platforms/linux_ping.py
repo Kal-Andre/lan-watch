@@ -6,6 +6,7 @@ def build_command(host: str, timeout_ms: int) -> list[str]:
     # Rounding upward.
     return ["ping", "-c", "1", "-W", str(timeout_seconds), host]
 
+#Catch latency time
 def parse_latency(output: str) -> float | None:
     match = re.search(r"time[=<]([\d.]+)\s*ms", output)
 
