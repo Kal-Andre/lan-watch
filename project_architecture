@@ -4,16 +4,15 @@ lan-watch/
 │   ├── settings.toml
 │   └── targets.toml
 │
-├── monitoring/
-│   ├── availability.py
-│   ├── latency.py
-│   ├── packet_loss.py
-│   ├── bandwidth.py
-│   ├── interface_monitor.py
-│   ├── device_discovery.py
-│   ├── service_monitor.py
-│   ├── configuration_monitor.py
-│   └── infrastructure_monitor.py
+monitoring/
+│
+├── models.py
+├── probe.py
+├── icmp_probe.py
+│
+└── platform/
+    ├── linux_ping.py
+    └── windows_ping.py
 │
 ├── core/
 │   ├── scheduler.py
